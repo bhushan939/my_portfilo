@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}Feedback - My Portfolio{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="container">
+        <h1>Feedback & Testimonials</h1>
+        <p class="breadcrumb">Home > Feedback</p>
+    </div>
+</div>
+
+<section class="feedback-section">
+    <div class="container">
+        <div class="feedback-grid">
+            <div class="feedback-form-wrapper">
+                <h2>Share Your Feedback</h2>
+                <p>
+                    Your feedback helps me improve and grow.  
+                    Feel free to share suggestions, reviews, or thoughts about my projects or portfolio.
+                </p>
+                
+                <form method="POST" enctype="multipart/form-data" class="feedback-form">
+                    <div class="form-group">
+                        <label for="feedback">Your Feedback *</label>
+                        <textarea id="feedback" name="feedback" rows="6" required 
+                                  class="form-textarea" 
+                                  placeholder="Write your feedback here..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="rating">Rating</label>
+                        <select id="rating" name="rating" class="form-select">
+                            <option value="">Select a rating</option>
+                            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                            <option value="4">⭐⭐⭐⭐ Very Good</option>
+                            <option value="3">⭐⭐⭐ Good</option>
+                            <option value="2">⭐⭐ Fair</option>
+                            <option value="1">⭐ Needs Improvement</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="attachment">Attachment (Optional)</label>
+                        <input type="file" id="attachment" name="attachment" class="form-input"
+                               accept=".pdf,.txt,.doc,.docx,.png,.jpg,.jpeg,.gif">
+                        <small>Max file size: 16MB</small>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Submit Feedback
+                    </button>
+                </form>
+            </div>
+            
+            <div class="testimonials-wrapper">
+                <h2>Testimonials</h2>
+                <p>Feedback received from mentors, peers, and collaborators.</p>
+                
+                <div class="testimonials-list">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "Bhushana shows strong dedication to learning and consistently delivers clean,
+                            well-structured code. A quick learner with good problem-solving skills."
+                        </p>
+                        <p class="testimonial-author">- Project Mentor</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "Great teamwork and communication skills. Actively contributes ideas and
+                            completes tasks responsibly."
+                        </p>
+                        <p class="testimonial-author">- Internship Team Member</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">
+                            "Demonstrates solid understanding of Java, Python, and web development
+                            fundamentals through academic projects."
+                        </p>
+                        <p class="testimonial-author">- Faculty Reviewer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

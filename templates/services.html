@@ -1,0 +1,191 @@
+{% extends "base.html" %}
+
+{% block title %}Services - My Portfolio{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="container">
+        <h1>Services</h1>
+        <p class="breadcrumb">Home > Services</p>
+    </div>
+</div>
+
+<section class="services-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>What I Offer</h2>
+            <p class="section-subtitle">
+                Skills and development support based on my academic learning and projects
+            </p>
+        </div>
+        
+        <div class="services-grid">
+            {% for service in services %}
+            <div class="service-card">
+                <div class="service-icon">{{ service.icon }}</div>
+                <h3>{{ service.title }}</h3>
+                <p>{{ service.description }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="detailed-services">
+    <div class="container">
+        <div class="service-detail-item">
+            <div class="service-detail-grid">
+                <div class="service-detail-text">
+                    <h2>Web Development</h2>
+                    <p>
+                        I build clean, responsive, and beginner-friendly web applications using
+                        HTML, CSS, JavaScript, and Python Flask as part of academic and personal projects.
+                    </p>
+                    
+                    <h4>What I Can Do:</h4>
+                    <ul class="service-list">
+                        <li>Static & dynamic website development</li>
+                        <li>Responsive layouts for mobile & desktop</li>
+                        <li>Basic backend integration using Flask</li>
+                        <li>Form handling & validation</li>
+                        <li>Basic deployment guidance</li>
+                    </ul>
+                </div>
+                <div class="service-detail-image">
+                    <div class="placeholder-service">💻</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-detail-item">
+            <div class="service-detail-grid">
+                <div class="service-detail-image">
+                    <div class="placeholder-service">⚙️</div>
+                </div>
+                <div class="service-detail-text">
+                    <h2>Backend & API Basics</h2>
+                    <p>
+                        I develop simple backend logic and REST-style APIs using Python and Flask
+                        for learning, projects, and demonstrations.
+                    </p>
+                    
+                    <h4>What I Can Do:</h4>
+                    <ul class="service-list">
+                        <li>Basic REST API creation</li>
+                        <li>CRUD operations</li>
+                        <li>Form & JSON data handling</li>
+                        <li>Basic authentication logic</li>
+                        <li>API testing using Postman</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-detail-item">
+            <div class="service-detail-grid">
+                <div class="service-detail-text">
+                    <h2>Database Fundamentals</h2>
+                    <p>
+                        Experience working with relational databases as part of academic
+                        coursework and mini-projects.
+                    </p>
+                    
+                    <h4>What I Can Do:</h4>
+                    <ul class="service-list">
+                        <li>Database schema design (basic)</li>
+                        <li>SQL queries (SELECT, INSERT, UPDATE)</li>
+                        <li>Flask-database integration</li>
+                        <li>Data storage & retrieval</li>
+                        <li>Basic normalization concepts</li>
+                    </ul>
+                </div>
+                <div class="service-detail-image">
+                    <div class="placeholder-service">🗄️</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-detail-item">
+            <div class="service-detail-grid">
+                <div class="service-detail-image">
+                    <div class="placeholder-service">📘</div>
+                </div>
+                <div class="service-detail-text">
+                    <h2>Academic & Project Support</h2>
+                    <p>
+                        I assist with academic mini-projects, assignments, and concept clarification
+                        related to programming and web development.
+                    </p>
+                    
+                    <h4>What I Can Help With:</h4>
+                    <ul class="service-list">
+                        <li>Mini-project development</li>
+                        <li>Code explanation & debugging</li>
+                        <li>Project documentation</li>
+                        <li>Basic system design explanation</li>
+                        <li>Interview & placement preparation basics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="pricing-section">
+    <div class="container">
+        <h2 class="section-title">Availability</h2>
+        
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Learning Projects</h3>
+                <div class="price">Free</div>
+                <p class="price-period">Academic Use</p>
+                <ul class="pricing-features">
+                    <li>Practice projects</li>
+                    <li>Self-learning</li>
+                    <li>Open-source usage</li>
+                </ul>
+                <button class="btn btn-secondary">Explore</button>
+            </div>
+            
+            <div class="pricing-card featured">
+                <h3>Internships</h3>
+                <div class="price">Open</div>
+                <p class="price-period">Learning Opportunity</p>
+                <ul class="pricing-features">
+                    <li>Hands-on experience</li>
+                    <li>Real-world exposure</li>
+                    <li>Mentorship focused</li>
+                </ul>
+                <button class="btn btn-primary">Preferred</button>
+            </div>
+            
+            <div class="pricing-card">
+                <h3>Entry-Level Roles</h3>
+                <div class="price">Open</div>
+                <p class="price-period">Full-Time / Trainee</p>
+                <ul class="pricing-features">
+                    <li>Junior developer roles</li>
+                    <li>Training based</li>
+                    <li>Skill growth oriented</li>
+                </ul>
+                <button class="btn btn-secondary">Contact</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <h2>Looking for Opportunities</h2>
+        <p>
+            I’m actively seeking internships, training programs, and entry-level roles
+            to grow as a software developer.
+        </p>
+        <a href="{{ url_for('contact') }}" class="btn btn-primary btn-large">
+            Contact Me
+        </a>
+    </div>
+</section>
+
+{% endblock %}

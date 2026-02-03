@@ -1,0 +1,143 @@
+{% extends "base.html" %}
+
+{% block title %}Skills - My Portfolio{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="container">
+        <h1>My Skills</h1>
+        <p class="breadcrumb">Home > Skills</p>
+    </div>
+</div>
+
+<section class="skills-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Technical Skills</h2>
+            <p class="section-subtitle">
+                Technologies I have learned through academics, projects, and self-practice
+            </p>
+        </div>
+        
+        <div class="skills-grid-detailed">
+            {% for category, skill_list in skills.items() %}
+            <div class="skill-category-card">
+                <h3 class="category-title">{{ category }}</h3>
+                <div class="skill-items-grid">
+                    {% for skill in skill_list %}
+                    <div class="skill-item-detailed">
+                        <div class="skill-icon">⭐</div>
+                        <p>{{ skill }}</p>
+                        <div class="skill-progress">
+                            <div class="progress-bar" style="width: {{ 60 + loop.index * 5 }}%"></div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="proficiency-section">
+    <div class="container">
+        <h2 class="section-title">Skill Proficiency</h2>
+        
+        <div class="proficiency-grid">
+            <div class="proficiency-card">
+                <h3>Strong</h3>
+                <ul class="proficiency-list">
+                    <li>Python</li>
+                    <li>HTML & CSS</li>
+                    <li>SQL (Basics)</li>
+                    <li>Flask (Basics)</li>
+                </ul>
+            </div>
+            
+            <div class="proficiency-card">
+                <h3>Intermediate</h3>
+                <ul class="proficiency-list">
+                    <li>JavaScript</li>
+                    <li>Bootstrap</li>
+                    <li>Git & GitHub</li>
+                    <li>REST API Basics</li>
+                </ul>
+            </div>
+            
+            <div class="proficiency-card">
+                <h3>Learning</h3>
+                <ul class="proficiency-list">
+                    <li>Data Structures</li>
+                    <li>DBMS Concepts</li>
+                    <li>Operating Systems</li>
+                    <li>Computer Networks</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="certifications-section">
+    <div class="container">
+        <h2 class="section-title">Certifications & Training</h2>
+        
+        <div class="certifications-grid">
+            <div class="certification-card">
+                <h3>GUI Development using Python</h3>
+                <p><strong>Infosys Foundation – CSR Program</strong></p>
+                <p class="cert-date">Completed: 2024</p>
+                <p class="cert-detail">Focused on Tkinter & Python fundamentals</p>
+            </div>
+            
+            <div class="certification-card">
+                <h3>Python Programming</h3>
+                <p><strong>Online Learning Platform</strong></p>
+                <p class="cert-date">Completed: 2023</p>
+                <p class="cert-detail">Core Python, OOP concepts, basic projects</p>
+            </div>
+            
+            <div class="certification-card">
+                <h3>Web Development Basics</h3>
+                <p><strong>Self-Learning / Academic</strong></p>
+                <p class="cert-date">Ongoing</p>
+                <p class="cert-detail">HTML, CSS, JavaScript, Flask integration</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="tools-section">
+    <div class="container">
+        <h2 class="section-title">Tools & Platforms</h2>
+        
+        <div class="tools-grid">
+            <div class="tool-item">
+                <h4>Programming</h4>
+                <p>Python, Java (Basics), JavaScript</p>
+            </div>
+            <div class="tool-item">
+                <h4>Web Technologies</h4>
+                <p>HTML5, CSS3, Bootstrap, Flask</p>
+            </div>
+            <div class="tool-item">
+                <h4>Development Tools</h4>
+                <p>VS Code, PyCharm</p>
+            </div>
+            <div class="tool-item">
+                <h4>Version Control</h4>
+                <p>Git, GitHub</p>
+            </div>
+            <div class="tool-item">
+                <h4>Databases</h4>
+                <p>MySQL, PostgreSQL (Basics)</p>
+            </div>
+            <div class="tool-item">
+                <h4>Operating Systems</h4>
+                <p>Windows, Linux (Basic Commands)</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

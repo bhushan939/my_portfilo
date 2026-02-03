@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+
+{% block title %}{{ project.title }} - My Portfolio{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div class="container">
+        <h1>{{ project.title }}</h1>
+        <p class="breadcrumb">
+            <a href="{{ url_for('portfolio') }}">Portfolio</a> > {{ project.title }}
+        </p>
+    </div>
+</div>
+
+<section class="project-detail">
+    <div class="container">
+        <div class="project-detail-grid">
+            <div class="project-detail-main">
+                <div class="project-image-detail">
+                    <div class="placeholder-image-large">{{ project.title[0] }}</div>
+                </div>
+                
+                <div class="project-description">
+                    <h2>Project Overview</h2>
+                    <p>
+                        {{ project.description }}
+                    </p>
+                    
+                    <h3>Project Goals</h3>
+                    <ul>
+                        <li>Apply theoretical concepts to a real-world use case</li>
+                        <li>Develop a clean, modular, and maintainable codebase</li>
+                        <li>Improve problem-solving and technical skills</li>
+                        <li>Build a user-friendly and functional application</li>
+                    </ul>
+                    
+                    <h3>Challenges & Learning</h3>
+                    <p>
+                        During this project, I faced challenges related to logic design,
+                        data handling, and optimizing application flow. These were addressed
+                        through careful debugging, code refactoring, and researching best
+                        practices, which significantly improved my understanding of the
+                        underlying technologies.
+                    </p>
+                    
+                    <h3>Outcome</h3>
+                    <p>
+                        The project was successfully completed and met all functional
+                        requirements. It helped strengthen my understanding of the
+                        technologies used and enhanced my confidence in building
+                        end-to-end applications.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="project-detail-sidebar">
+                <div class="info-box">
+                    <h3>Technologies Used</h3>
+                    <div class="tech-list">
+                        {% for tech in project.technologies %}
+                        <span class="tech-badge-large">{{ tech }}</span>
+                        {% endfor %}
+                    </div>
+                </div>
+                
+                <div class="info-box">
+                    <h3>Project Details</h3>
+                    <ul class="details-list">
+                        <li><strong>Type:</strong> Academic / Personal Project</li>
+                        <li><strong>Duration:</strong> Few Weeks</li>
+                        <li><strong>Team Size:</strong> Individual / Small Team</li>
+                        <li><strong>Status:</strong> Completed</li>
+                    </ul>
+                </div>
+                
+                <div class="info-box">
+                    <h3>Reviewer Feedback</h3>
+                    <blockquote>
+                        "Demonstrates a good understanding of core concepts and shows
+                        consistent effort in implementing features correctly."
+                    </blockquote>
+                    <p class="quote-author">- Mentor / Faculty Reviewer</p>
+                </div>
+                
+                <div class="project-actions">
+                    <a href="#" class="btn btn-primary" target="_blank">
+                        View Demo (If Available)
+                    </a>
+                    <a href="#" class="btn btn-secondary" target="_blank">
+                        View Source Code
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="related-projects">
+    <div class="container">
+        <h2 class="section-title">Other Projects</h2>
+        <div class="text-center">
+            <a href="{{ url_for('portfolio') }}" class="btn btn-primary">
+                View All Projects
+            </a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
