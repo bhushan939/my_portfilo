@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flask Portfolio Website
 
 A comprehensive, fully-featured portfolio website built with Flask, demonstrating all core Flask concepts and best practices.
@@ -429,3 +430,6 @@ For issues, questions, or suggestions, please refer to the Flask documentation o
 ---
 
 **Happy Coding! 🚀**
+=======
+# my_portfilo
+>>>>>>> 99304fc9d0a5f1900f1c87930754d38243434a50
